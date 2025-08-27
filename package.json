@@ -1,0 +1,46 @@
+{
+  "name": "vite-plugin-micro-qiankun",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "pnpm run build --watch",
+    "build": "tsup src/index.ts --dts --format cjs,esm",
+    "example:main": "cd examples/main-react-app && pnpm run dev",
+    "example:sub-react": "cd examples/sub-react-app && pnpm run dev"
+  },
+  "files": [
+    "dist",
+    "package.json",
+    "README.md"
+  ],
+  "keywords": [
+    "vite",
+    "plugin",
+    "qiankun",
+    "micro-frontend",
+    "microfrontend",
+    "react",
+    "vue",
+    "typescript"
+  ],
+  "author": "miniliupeng",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miniliupeng/vite-plugin-micro-qiankun.git"
+  },
+  "bugs": {
+    "url": "https://github.com/miniliupeng/vite-plugin-micro-qiankun/issues"
+  },
+  "homepage": "https://github.com/miniliupeng/vite-plugin-micro-qiankun#readme",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2",
+    "vite": "*"
+  }
+}
